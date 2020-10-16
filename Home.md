@@ -68,6 +68,6 @@ int main (int argc, char *argv[])
 El código anterior contiene el encabezado omp.h, lo cual nos permite utilizar OpenMP; igualmente vemos que la instrucción `#define NUM_THREADS 6` es incluida y esto nos permite definir cuántos hilos de procesamiento queremos utilizar. La porción de código a paralelizar debe estar incluida en la sección  `#pragma omp parallel` . La salida en la Terminal del programa presentado se muestra en la siguiente imagen:
 
 
-
+![](PruebaHelloWorldOpenMP.png)
 
 
