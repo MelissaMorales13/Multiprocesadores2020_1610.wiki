@@ -1,5 +1,3 @@
-# Home
-
 ## OpenMP: Instalación y uso en macOS Catalina
 
 Open MP (Open MultiProcessing) es una herramienta que permite agregar paralelismo a nuestros códigos de aplicación. Consiste en un conjunto de directivas de compilación, rutinas de biblioteca y variables de entorno que influyen en el comportamiento en tiempo de ejecución de un programa.
